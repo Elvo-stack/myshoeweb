@@ -34,6 +34,9 @@
         .hero img {
             width: 50%;
             height: auto;
+            float: right;
+  clip-path: circle(40%);
+  shape-outside: circle(45%);
         }
 
   .content {
@@ -219,6 +222,10 @@ div.scroll-container {
 
 div.scroll-container img {
   padding: 10px;
+  
 }
+
+    
+
 
            
